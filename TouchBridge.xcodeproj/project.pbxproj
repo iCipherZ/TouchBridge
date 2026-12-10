@@ -1,0 +1,786 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		127BC07418A81A39D478E3E8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9FD12C1EF7CB455F2C4B10 /* ContentView.swift */; };
+		1BC62AE86ECF31B00C802868 /* TouchBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E60E4AFA3744BF96BA7546F6 /* TouchBridgeApp.swift */; };
+		1E271866EC83B433AB636559 /* TouchBridgeMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CDEB645786ACA72F0260C3A /* TouchBridgeMacApp.swift */; };
+		1F43B2D3279F5C999E69EDF8 /* MessageFraming.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA2C09C4B559029EFDAFEC36 /* MessageFraming.swift */; };
+		24362522F31C1DC3055E2886 /* iPadClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E92E636BE8F75BBEF76F32 /* iPadClient.swift */; };
+		2D77245156DE5FD9D5F6F69E /* TrackpadSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 803AA39E692C64C93EF8FD97 /* TrackpadSurfaceView.swift */; };
+		3A4DC4844CA833296AD9C724 /* MacServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81A505AA3B7FD36E0432A7C /* MacServer.swift */; };
+		3E633B52253F464DFAF0F3CA /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502ACD1B48BADD122378ECA6 /* Protocol.swift */; };
+		4192EFC97C6BBE9A9CDA0D2E /* SketchpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D532640172D735683DC1F43 /* SketchpadView.swift */; };
+		6249D6A0B90B3C2489CBE94C /* AccessibilityPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFA1DB6D9900063E16CC37E4 /* AccessibilityPermission.swift */; };
+		6757F9A4611D097B39B8483E /* ProtocolStubTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C234EF8B2988F32FC079C90 /* ProtocolStubTests.swift */; };
+		7443FCE1AD3839465AA57834 /* SketchpadCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F2F4327C5618766068D0C2E /* SketchpadCanvasView.swift */; };
+		7C30C688D3C3294D620EF424 /* DrawingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF091D884FFD551B5707C97 /* DrawingStore.swift */; };
+		949126E6AE077A4783573CE8 /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 502ACD1B48BADD122378ECA6 /* Protocol.swift */; };
+		98D3844083271376C6ECA977 /* SketchpadScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C54A2232DAD4FC5D0849B7 /* SketchpadScreen.swift */; };
+		A5C2BE15485E5B2EA4F41911 /* MessageFraming.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA2C09C4B559029EFDAFEC36 /* MessageFraming.swift */; };
+		B4F212F86DF4272BD5E5A36E /* PointerEventAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F430CCB57BABE818DD75D180 /* PointerEventAdapter.swift */; };
+		BF16AA7D3A2F3A6CCFB926CB /* SketchTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7639BDF639247F4AEC0CA1CB /* SketchTool.swift */; };
+		CD0B4FC210ABF64EBC1C7BFC /* ProtocolStubTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D4AF2D74F09D20F268AC71 /* ProtocolStubTests.swift */; };
+		D641F19E2DDCB48586BEB21C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D17DABABAC1990C61A3B9C8 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3579FF091D0CFF2E317B7CC3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FB87B76DB7C57BEB964CF74C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1AEE967F05B298AE8B3483EA;
+			remoteInfo = TouchBridge;
+		};
+		72E1E736BB69CCF592BB0B79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FB87B76DB7C57BEB964CF74C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DEA9059B5A5692F754FBC300;
+			remoteInfo = TouchBridgeMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		005E7009AA1B1E5B740436EC /* SECURITY_PRIVACY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SECURITY_PRIVACY.md; sourceTree = "<group>"; };
+		15F039A2C3629F4EFB34C8CF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		17E92E636BE8F75BBEF76F32 /* iPadClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPadClient.swift; sourceTree = "<group>"; };
+		1D17DABABAC1990C61A3B9C8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2C234EF8B2988F32FC079C90 /* ProtocolStubTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolStubTests.swift; sourceTree = "<group>"; };
+		2D532640172D735683DC1F43 /* SketchpadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchpadView.swift; sourceTree = "<group>"; };
+		3BF77DAFEDD83B0B059796AA /* DECISIONS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = DECISIONS.md; sourceTree = "<group>"; };
+		3F2F4327C5618766068D0C2E /* SketchpadCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchpadCanvasView.swift; sourceTree = "<group>"; };
+		452E79EFC6022546EE07EAEC /* TouchBridge_Complete_Documentation.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = TouchBridge_Complete_Documentation.md; sourceTree = "<group>"; };
+		47C54A2232DAD4FC5D0849B7 /* SketchpadScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchpadScreen.swift; sourceTree = "<group>"; };
+		47D4AF2D74F09D20F268AC71 /* ProtocolStubTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolStubTests.swift; sourceTree = "<group>"; };
+		502ACD1B48BADD122378ECA6 /* Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+		5F9FD12C1EF7CB455F2C4B10 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		65044A48D2548DBA04E518C1 /* IMPLEMENTATION_PLAN.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = IMPLEMENTATION_PLAN.md; sourceTree = "<group>"; };
+		72EB6403263D73F5BD701712 /* ROADMAP.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ROADMAP.md; sourceTree = "<group>"; };
+		74347FFF866C8711448EB941 /* CONNECTIVITY_PROTOCOL.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CONNECTIVITY_PROTOCOL.md; sourceTree = "<group>"; };
+		7639BDF639247F4AEC0CA1CB /* SketchTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchTool.swift; sourceTree = "<group>"; };
+		7BF091D884FFD551B5707C97 /* DrawingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingStore.swift; sourceTree = "<group>"; };
+		803AA39E692C64C93EF8FD97 /* TrackpadSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadSurfaceView.swift; sourceTree = "<group>"; };
+		8CDEB645786ACA72F0260C3A /* TouchBridgeMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchBridgeMacApp.swift; sourceTree = "<group>"; };
+		986824CC4BA745DB7E561F0D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		9B6B565782B37B758C52FBB2 /* TouchBridgeMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TouchBridgeMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0543ECA84D2EB41286B9CE9 /* TouchBridgeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TouchBridgeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A81A505AA3B7FD36E0432A7C /* MacServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacServer.swift; sourceTree = "<group>"; };
+		A848C3A76FA8D8271E2A8BFA /* TouchBridge.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TouchBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF0FDECAA62E07FDAEBB6ED5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CA2C09C4B559029EFDAFEC36 /* MessageFraming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageFraming.swift; sourceTree = "<group>"; };
+		D069C4841CBC119C11563E76 /* XCODE_SETUP.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = XCODE_SETUP.md; sourceTree = "<group>"; };
+		D33E7F1023D1086E2C2C1E26 /* ARCHITECTURE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ARCHITECTURE.md; sourceTree = "<group>"; };
+		D57B6638762B7E17DA7B777A /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		DD279887FC444DC2D5DBCE45 /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
+		DEF85DA1C368251783771FEE /* TouchBridgeMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TouchBridgeMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0AF2DD24CC2C8319F30197C /* TESTING_RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = TESTING_RELEASE.md; sourceTree = "<group>"; };
+		E60E4AFA3744BF96BA7546F6 /* TouchBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchBridgeApp.swift; sourceTree = "<group>"; };
+		EFA1DB6D9900063E16CC37E4 /* AccessibilityPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermission.swift; sourceTree = "<group>"; };
+		F430CCB57BABE818DD75D180 /* PointerEventAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointerEventAdapter.swift; sourceTree = "<group>"; };
+		F91688CEE5D29B796DB62CA6 /* PRODUCT_REQUIREMENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PRODUCT_REQUIREMENTS.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1390CAF70076C54A47212BE6 /* Trackpad */ = {
+			isa = PBXGroup;
+			children = (
+				803AA39E692C64C93EF8FD97 /* TrackpadSurfaceView.swift */,
+			);
+			path = Trackpad;
+			sourceTree = "<group>";
+		};
+		29B9C35972389F3B30D06C84 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				D33E7F1023D1086E2C2C1E26 /* ARCHITECTURE.md */,
+				74347FFF866C8711448EB941 /* CONNECTIVITY_PROTOCOL.md */,
+				3BF77DAFEDD83B0B059796AA /* DECISIONS.md */,
+				65044A48D2548DBA04E518C1 /* IMPLEMENTATION_PLAN.md */,
+				F91688CEE5D29B796DB62CA6 /* PRODUCT_REQUIREMENTS.md */,
+				72EB6403263D73F5BD701712 /* ROADMAP.md */,
+				005E7009AA1B1E5B740436EC /* SECURITY_PRIVACY.md */,
+				E0AF2DD24CC2C8319F30197C /* TESTING_RELEASE.md */,
+				D069C4841CBC119C11563E76 /* XCODE_SETUP.md */,
+			);
+			path = docs;
+			sourceTree = "<group>";
+		};
+		4F0D13BAA6BF2036DC203E57 /* TouchBridgeMacTests */ = {
+			isa = PBXGroup;
+			children = (
+				47D4AF2D74F09D20F268AC71 /* ProtocolStubTests.swift */,
+			);
+			path = TouchBridgeMacTests;
+			sourceTree = "<group>";
+		};
+		569D106B4A467A7FBC6AA7BC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A848C3A76FA8D8271E2A8BFA /* TouchBridge.app */,
+				9B6B565782B37B758C52FBB2 /* TouchBridgeMac.app */,
+				DEF85DA1C368251783771FEE /* TouchBridgeMacTests.xctest */,
+				A0543ECA84D2EB41286B9CE9 /* TouchBridgeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6944483B019D232874558C31 /* Connection */ = {
+			isa = PBXGroup;
+			children = (
+				17E92E636BE8F75BBEF76F32 /* iPadClient.swift */,
+			);
+			path = Connection;
+			sourceTree = "<group>";
+		};
+		6FFCF4C297887A9B14700DA3 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CA2C09C4B559029EFDAFEC36 /* MessageFraming.swift */,
+				502ACD1B48BADD122378ECA6 /* Protocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A2B4E75873B4CAFF2763078C /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				EEB6CC425FD479018B33AC56 /* Connection */,
+				F187B70F8650C00B029D3C13 /* Input */,
+				C211F8F2EA431FC630983A47 /* Permissions */,
+				A6C299622EB44E011B296EDA /* Sketchpad */,
+				5F9FD12C1EF7CB455F2C4B10 /* ContentView.swift */,
+				15F039A2C3629F4EFB34C8CF /* Info.plist */,
+				8CDEB645786ACA72F0260C3A /* TouchBridgeMacApp.swift */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		A6C299622EB44E011B296EDA /* Sketchpad */ = {
+			isa = PBXGroup;
+			children = (
+				7BF091D884FFD551B5707C97 /* DrawingStore.swift */,
+				3F2F4327C5618766068D0C2E /* SketchpadCanvasView.swift */,
+			);
+			path = Sketchpad;
+			sourceTree = "<group>";
+		};
+		B226B79708B388077D90BB20 = {
+			isa = PBXGroup;
+			children = (
+				29B9C35972389F3B30D06C84 /* docs */,
+				DEFB392D2424541BB4C4AD13 /* iPad */,
+				A2B4E75873B4CAFF2763078C /* Mac */,
+				6FFCF4C297887A9B14700DA3 /* Shared */,
+				E7E30CE6C203DBCB17C850D5 /* Tests */,
+				D57B6638762B7E17DA7B777A /* LICENSE */,
+				DD279887FC444DC2D5DBCE45 /* project.yml */,
+				986824CC4BA745DB7E561F0D /* README.md */,
+				452E79EFC6022546EE07EAEC /* TouchBridge_Complete_Documentation.md */,
+				569D106B4A467A7FBC6AA7BC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C211F8F2EA431FC630983A47 /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				EFA1DB6D9900063E16CC37E4 /* AccessibilityPermission.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		D4AAAF2E447535C73092A491 /* Sketchpad */ = {
+			isa = PBXGroup;
+			children = (
+				47C54A2232DAD4FC5D0849B7 /* SketchpadScreen.swift */,
+				2D532640172D735683DC1F43 /* SketchpadView.swift */,
+				7639BDF639247F4AEC0CA1CB /* SketchTool.swift */,
+			);
+			path = Sketchpad;
+			sourceTree = "<group>";
+		};
+		D666EE815C924EFDB05BE37C /* TouchBridgeTests */ = {
+			isa = PBXGroup;
+			children = (
+				2C234EF8B2988F32FC079C90 /* ProtocolStubTests.swift */,
+			);
+			path = TouchBridgeTests;
+			sourceTree = "<group>";
+		};
+		DEFB392D2424541BB4C4AD13 /* iPad */ = {
+			isa = PBXGroup;
+			children = (
+				6944483B019D232874558C31 /* Connection */,
+				D4AAAF2E447535C73092A491 /* Sketchpad */,
+				1390CAF70076C54A47212BE6 /* Trackpad */,
+				1D17DABABAC1990C61A3B9C8 /* ContentView.swift */,
+				BF0FDECAA62E07FDAEBB6ED5 /* Info.plist */,
+				E60E4AFA3744BF96BA7546F6 /* TouchBridgeApp.swift */,
+			);
+			path = iPad;
+			sourceTree = "<group>";
+		};
+		E7E30CE6C203DBCB17C850D5 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				4F0D13BAA6BF2036DC203E57 /* TouchBridgeMacTests */,
+				D666EE815C924EFDB05BE37C /* TouchBridgeTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		EEB6CC425FD479018B33AC56 /* Connection */ = {
+			isa = PBXGroup;
+			children = (
+				A81A505AA3B7FD36E0432A7C /* MacServer.swift */,
+			);
+			path = Connection;
+			sourceTree = "<group>";
+		};
+		F187B70F8650C00B029D3C13 /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				F430CCB57BABE818DD75D180 /* PointerEventAdapter.swift */,
+			);
+			path = Input;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AEE967F05B298AE8B3483EA /* TouchBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B3CD5146BE15FFFAF32043B /* Build configuration list for PBXNativeTarget "TouchBridge" */;
+			buildPhases = (
+				47FB89CB2FCFFD7B5F91276C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TouchBridge;
+			packageProductDependencies = (
+			);
+			productName = TouchBridge;
+			productReference = A848C3A76FA8D8271E2A8BFA /* TouchBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5ECC0046FEEC140B497AACEA /* TouchBridgeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54EDC7F09B0A0D8EF16283ED /* Build configuration list for PBXNativeTarget "TouchBridgeTests" */;
+			buildPhases = (
+				46D67586B473EACE0F974642 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23E01F9832FF4EC33C15B1B0 /* PBXTargetDependency */,
+			);
+			name = TouchBridgeTests;
+			packageProductDependencies = (
+			);
+			productName = TouchBridgeTests;
+			productReference = A0543ECA84D2EB41286B9CE9 /* TouchBridgeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		995C1C16071F7BEE369D6ABD /* TouchBridgeMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22960418539A0CFED3249B78 /* Build configuration list for PBXNativeTarget "TouchBridgeMacTests" */;
+			buildPhases = (
+				B675989E99441FBCF3C91692 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD536E3FA029227DC7038172 /* PBXTargetDependency */,
+			);
+			name = TouchBridgeMacTests;
+			packageProductDependencies = (
+			);
+			productName = TouchBridgeMacTests;
+			productReference = DEF85DA1C368251783771FEE /* TouchBridgeMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DEA9059B5A5692F754FBC300 /* TouchBridgeMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDE1BEB4458D9C5347F557B8 /* Build configuration list for PBXNativeTarget "TouchBridgeMac" */;
+			buildPhases = (
+				B6C30DB8E2B7B78CD57EBE44 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TouchBridgeMac;
+			packageProductDependencies = (
+			);
+			productName = TouchBridgeMac;
+			productReference = 9B6B565782B37B758C52FBB2 /* TouchBridgeMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FB87B76DB7C57BEB964CF74C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1AEE967F05B298AE8B3483EA = {
+						DevelopmentTeam = ABM83L2D93;
+						ProvisioningStyle = Automatic;
+					};
+					5ECC0046FEEC140B497AACEA = {
+						DevelopmentTeam = ABM83L2D93;
+						ProvisioningStyle = Automatic;
+					};
+					995C1C16071F7BEE369D6ABD = {
+						DevelopmentTeam = ABM83L2D93;
+						ProvisioningStyle = Automatic;
+					};
+					DEA9059B5A5692F754FBC300 = {
+						DevelopmentTeam = ABM83L2D93;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4021C59334F8D2E953522229 /* Build configuration list for PBXProject "TouchBridge" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B226B79708B388077D90BB20;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 569D106B4A467A7FBC6AA7BC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AEE967F05B298AE8B3483EA /* TouchBridge */,
+				DEA9059B5A5692F754FBC300 /* TouchBridgeMac */,
+				5ECC0046FEEC140B497AACEA /* TouchBridgeTests */,
+				995C1C16071F7BEE369D6ABD /* TouchBridgeMacTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46D67586B473EACE0F974642 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6757F9A4611D097B39B8483E /* ProtocolStubTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		47FB89CB2FCFFD7B5F91276C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D641F19E2DDCB48586BEB21C /* ContentView.swift in Sources */,
+				A5C2BE15485E5B2EA4F41911 /* MessageFraming.swift in Sources */,
+				949126E6AE077A4783573CE8 /* Protocol.swift in Sources */,
+				BF16AA7D3A2F3A6CCFB926CB /* SketchTool.swift in Sources */,
+				98D3844083271376C6ECA977 /* SketchpadScreen.swift in Sources */,
+				4192EFC97C6BBE9A9CDA0D2E /* SketchpadView.swift in Sources */,
+				1BC62AE86ECF31B00C802868 /* TouchBridgeApp.swift in Sources */,
+				2D77245156DE5FD9D5F6F69E /* TrackpadSurfaceView.swift in Sources */,
+				24362522F31C1DC3055E2886 /* iPadClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B675989E99441FBCF3C91692 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD0B4FC210ABF64EBC1C7BFC /* ProtocolStubTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6C30DB8E2B7B78CD57EBE44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6249D6A0B90B3C2489CBE94C /* AccessibilityPermission.swift in Sources */,
+				127BC07418A81A39D478E3E8 /* ContentView.swift in Sources */,
+				7C30C688D3C3294D620EF424 /* DrawingStore.swift in Sources */,
+				3A4DC4844CA833296AD9C724 /* MacServer.swift in Sources */,
+				1F43B2D3279F5C999E69EDF8 /* MessageFraming.swift in Sources */,
+				B4F212F86DF4272BD5E5A36E /* PointerEventAdapter.swift in Sources */,
+				3E633B52253F464DFAF0F3CA /* Protocol.swift in Sources */,
+				7443FCE1AD3839465AA57834 /* SketchpadCanvasView.swift in Sources */,
+				1E271866EC83B433AB636559 /* TouchBridgeMacApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		23E01F9832FF4EC33C15B1B0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1AEE967F05B298AE8B3483EA /* TouchBridge */;
+			targetProxy = 3579FF091D0CFF2E317B7CC3 /* PBXContainerItemProxy */;
+		};
+		AD536E3FA029227DC7038172 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DEA9059B5A5692F754FBC300 /* TouchBridgeMac */;
+			targetProxy = 72E1E736BB69CCF592BB0B79 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1E7F7B91D0F858D084DB192C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iPad/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridge;
+				PRODUCT_NAME = TouchBridge;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		20FBAD43F2E455ABF757233A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iPad/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridge;
+				PRODUCT_NAME = TouchBridge;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		4437B7BF7D3A0F5F2F10D06A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridgeMacTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TouchBridgeMac.app/Contents/MacOS/TouchBridgeMac";
+			};
+			name = Release;
+		};
+		44BF6E46BB5B7A658642F759 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridgeMac;
+				PRODUCT_NAME = TouchBridgeMac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		4656D644A41ECFD7ED6DBC77 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridgeMac;
+				PRODUCT_NAME = TouchBridgeMac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		53C402764058B5F3B3B47983 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridgeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TouchBridge.app/TouchBridge";
+			};
+			name = Debug;
+		};
+		760416F49E389EE54D07786A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A1CB435E239D07F8B9676FE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridgeMacTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TouchBridgeMac.app/Contents/MacOS/TouchBridgeMac";
+			};
+			name = Debug;
+		};
+		A2A24324C8FCFC8B48359C71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F6D423F6BA177F4B00F753EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ABM83L2D93;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchbridge.TouchBridgeTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TouchBridge.app/TouchBridge";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22960418539A0CFED3249B78 /* Build configuration list for PBXNativeTarget "TouchBridgeMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1CB435E239D07F8B9676FE0 /* Debug */,
+				4437B7BF7D3A0F5F2F10D06A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4021C59334F8D2E953522229 /* Build configuration list for PBXProject "TouchBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A24324C8FCFC8B48359C71 /* Debug */,
+				760416F49E389EE54D07786A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		54EDC7F09B0A0D8EF16283ED /* Build configuration list for PBXNativeTarget "TouchBridgeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53C402764058B5F3B3B47983 /* Debug */,
+				F6D423F6BA177F4B00F753EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8B3CD5146BE15FFFAF32043B /* Build configuration list for PBXNativeTarget "TouchBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20FBAD43F2E455ABF757233A /* Debug */,
+				1E7F7B91D0F858D084DB192C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CDE1BEB4458D9C5347F557B8 /* Build configuration list for PBXNativeTarget "TouchBridgeMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4656D644A41ECFD7ED6DBC77 /* Debug */,
+				44BF6E46BB5B7A658642F759 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FB87B76DB7C57BEB964CF74C /* Project object */;
+}

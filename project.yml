@@ -1,0 +1,115 @@
+name: TouchBridge
+options:
+  bundleIdPrefix: com.touchbridge
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: ABM83L2D93
+    CODE_SIGN_STYLE: Automatic
+configs:
+  Debug: debug
+  Release: release
+fileGroups:
+  - docs
+  - README.md
+  - TouchBridge_Complete_Documentation.md
+  - LICENSE
+  - project.yml
+targets:
+  TouchBridge:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: iPad
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.touchbridge.TouchBridge
+        PRODUCT_NAME: TouchBridge
+        TARGETED_DEVICE_FAMILY: "2"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: false
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: false
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ABM83L2D93
+    info:
+      path: iPad/Info.plist
+      properties:
+        CFBundleDisplayName: TouchBridge
+        NSLocalNetworkUsageDescription: TouchBridge finds your Mac nearby over Bluetooth and peer Wi‑Fi to send trackpad and drawing input.
+        NSBonjourServices:
+          - _touchbridge._tcp
+        UIRequiresFullScreen: false
+        UIDeviceFamily: [2]
+    scheme:
+      testTargets:
+        - TouchBridgeTests
+
+  TouchBridgeMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Mac
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.touchbridge.TouchBridgeMac
+        PRODUCT_NAME: TouchBridgeMac
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ABM83L2D93
+        COMBINE_HIDPI_IMAGES: YES
+    info:
+      path: Mac/Info.plist
+      properties:
+        CFBundleDisplayName: TouchBridge Mac
+        NSLocalNetworkUsageDescription: TouchBridge finds your iPad nearby over Bluetooth and peer Wi‑Fi to receive trackpad and drawing input.
+        NSBonjourServices:
+          - _touchbridge._tcp
+        LSMinimumSystemVersion: "14.0"
+        NSPrincipalClass: NSApplication
+    scheme:
+      testTargets:
+        - TouchBridgeMacTests
+
+  TouchBridgeTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Tests/TouchBridgeTests
+    dependencies:
+      - target: TouchBridge
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.touchbridge.TouchBridgeTests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ABM83L2D93
+        TARGETED_DEVICE_FAMILY: "2"
+
+  TouchBridgeMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Tests/TouchBridgeMacTests
+    dependencies:
+      - target: TouchBridgeMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.touchbridge.TouchBridgeMacTests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ABM83L2D93

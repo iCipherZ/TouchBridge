@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods / Carthage (if added later)
+Pods/
+Carthage/Build/
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+*.provisionprofile
+Secrets/
+secrets/
+**/AuthKey_*.p8
+**/GoogleService-Info.plist
+**/credentials.json
+
+# IDE / tooling
+.idea/
+*.swp
+*~
+.vscode/
+.cursor/
+orca/
